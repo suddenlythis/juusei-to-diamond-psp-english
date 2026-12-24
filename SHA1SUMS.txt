@@ -1,0 +1,13 @@
+Juusei to Diamond (PSP) - English translation v1.0 - SHA-1 checksums
+
+The release download
+5b08a9f419f5b2cf4aecc29020703bf45dc73690  JuuseiToDiamond-EN-v1.0.zip
+
+Files inside the zip
+a90122e328a2bc6b30fe2cab8b8341e2225dbe7e  JuuseiToDiamond-EN-v1.0.xdelta
+
+Your original files
+9a11c6353ecb388400dc8a2347b21ba478cf676f  Juusei to Diamond (Japan).iso
+
+After patching
+0fd94ebf90c7bc8ae324401454cf80b6a5e926ee  Juusei to Diamond (English).iso
